@@ -61,3 +61,5 @@ jobs:
             git commit -m "chore: move the v1.0.0 release into RegiLearn"
             git push
           fi
+
+# This one-time workflow migrates the published installer into this repository.
