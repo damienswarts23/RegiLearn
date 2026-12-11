@@ -28,7 +28,7 @@ The desktop H2 profile is for packaged use. MySQL is the development configurati
 
 ## Install
 
-**[Download RegiLearn 1.0.0 for Windows](https://github.com/damienswarts23/RegiLearn-Student-Registration-System-/releases/download/v1.0.0/RegiLearn-Setup.exe)** · [View release notes](https://github.com/damienswarts23/RegiLearn-Student-Registration-System-/releases/tag/v1.0.0)
+**[Download RegiLearn 1.0.0 for Windows](https://github.com/damienswarts23/RegiLearn-Student-Registration-System-/releases/download/v1.0.0/RegiLearn-Setup.exe)** · [View release notes](docs/releases/v1.0.0.md)
 
 The v1.0.0 installer is temporarily hosted in the original repository while the release asset is being migrated here.
 
