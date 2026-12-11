@@ -1,0 +1,44 @@
+# IntelliJ project files stay local
+.idea/
+
+# Maven build outputs
+**/target/
+
+# Generated app images, installers, staging and diagnostics
+**/dist/
+**/installer-output/
+**/*diagnostic*
+**/*-candidate/
+**/*before-icon-*/
+*.dmp
+hs_err_pid*.log
+*.jfr
+**/captures/
+**/temp-captures/
+**/*-capture-*.png
+
+# Local runtime output and persistent databases
+*.log
+*.lock
+*.mv.db
+*.trace.db
+*.lock.db
+*.temp.db
+
+# Local environment and secret-bearing configuration
+.env
+.env.*
+!.env.example
+**/application-local.properties
+**/application-secret.properties
+**/config/application-local.properties
+**/secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
