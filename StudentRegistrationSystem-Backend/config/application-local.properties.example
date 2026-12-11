@@ -1,0 +1,9 @@
+# Copy to config/application-local.properties, then set the environment variables
+# in the same process before starting the backend with the "local" profile.
+spring.datasource.url=${REGILEARN_MYSQL_URL:jdbc:mysql://localhost:3306/student_registration_db?createDatabaseIfNotExist=true}
+spring.datasource.username=${REGILEARN_MYSQL_USERNAME:root}
+spring.datasource.password=${REGILEARN_MYSQL_PASSWORD:}
+
+app.admin.username=${REGILEARN_ADMIN_USERNAME:admin@cput.ac.za}
+app.admin.password=${REGILEARN_ADMIN_PASSWORD:}
+app.admin.name=${REGILEARN_ADMIN_NAME:Damien Swarts}

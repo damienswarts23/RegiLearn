@@ -1,0 +1,38 @@
+name: RegiLearn build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-build:
+    name: Windows Maven build and targeted tests
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 25
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+          cache-dependency-path: |
+            pom.xml
+            **/pom.xml
+            StudentRegistrationSystem-Backend/.mvn/wrapper/maven-wrapper.properties
+
+      - name: Build the complete Maven reactor
+        shell: cmd
+        run: .\StudentRegistrationSystem-Backend\mvnw.cmd -B -ntp -f "%GITHUB_WORKSPACE%\pom.xml" -DskipTests clean package
+
+      - name: Run the targeted H2 and account-security tests
+        shell: cmd
+        run: .\StudentRegistrationSystem-Backend\mvnw.cmd -B -ntp -f "%GITHUB_WORKSPACE%\pom.xml" -pl StudentRegistrationSystem-Backend -Dtest=DesktopProfileSmokeTest,AccountSecurityTest test
