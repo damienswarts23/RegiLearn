@@ -28,7 +28,9 @@ The desktop H2 profile is for packaged use. MySQL is the development configurati
 
 ## Install
 
-**[Download RegiLearn 1.0.0 for Windows](https://github.com/damienswarts23/RegiLearn/releases/download/v1.0.0/RegiLearn-Setup.exe)** · [View release notes](https://github.com/damienswarts23/RegiLearn/releases/tag/v1.0.0)
+**[Download RegiLearn 1.0.0 for Windows](https://github.com/damienswarts23/RegiLearn-Student-Registration-System-/releases/download/v1.0.0/RegiLearn-Setup.exe)** · [View release notes](https://github.com/damienswarts23/RegiLearn-Student-Registration-System-/releases/tag/v1.0.0)
+
+The v1.0.0 installer is temporarily hosted in the original repository while the release asset is being migrated here.
 
 Download and run `RegiLearn-Setup.exe`, choose an install directory, and optionally select a Desktop shortcut. The integrated distribution bundles its Java runtime and does not require IntelliJ, Maven, or a separately installed MySQL server for packaged H2 use. User data remains under `%LOCALAPPDATA%\RegiLearn\data`, independent of installation and ordinary uninstall.
 
